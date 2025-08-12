@@ -1,0 +1,174 @@
+[
+  {
+    "title": "Margherita Pizza",
+    "category": "Pizza",
+    "price": 249,
+    "description": "A timeless Italian classic made with a crispy, hand-tossed crust, fresh tomato sauce, creamy mozzarella cheese, and a touch of basil leaves. Simple yet flavorful, perfect for cheese lovers and purists. Lightly drizzled with olive oil for extra aroma. A must-try for first-timers. Great for both lunch and dinner.",
+    "image": "/uploads/margherita.jpeg"
+  },
+  {
+    "title": "Pepperoni Pizza",
+    "category": "Pizza",
+    "price": 299,
+    "description": "A meat-lover’s delight featuring a generous topping of spicy pepperoni slices over a bed of melted mozzarella and seasoned tomato sauce. The crust is soft yet crispy on the edges. It’s smoky, savory, and addictively delicious. Ideal for parties or movie nights. One of our bestsellers.",
+    "image": "/uploads/pepperoni.jpeg"
+  },
+  {
+    "title": "Veggie Supreme Pizza",
+    "category": "Pizza",
+    "price": 279,
+    "description": "Loaded with fresh vegetables like bell peppers, sweet corn, onions, black olives, and mushrooms. The crunch of veggies with gooey cheese makes it a delightful vegetarian option. Tangy sauce adds depth to every bite. A filling meal on its own. Loved by all age groups.",
+    "image": "/uploads/veggie-supreme.jpeg"
+  },
+  {
+    "title": "BBQ Chicken Pizza",
+    "category": "Pizza",
+    "price": 319,
+    "description": "Smoky BBQ chicken chunks layered over creamy mozzarella and a sweet-spicy BBQ base. Garnished with onions and cilantro. A unique twist for those who love bold flavors. Juicy chicken combined with a golden crust. Pairs great with soft drinks or garlic bread.",
+    "image": "/uploads/bbq-chicken.jpeg"
+  },
+  {
+    "title": "Four Cheese Pizza",
+    "category": "Pizza",
+    "price": 299,
+    "description": "A cheesy indulgence featuring a rich blend of mozzarella, cheddar, parmesan, and blue cheese. Perfectly melted and bubbling, it delivers a savory umami explosion. Smooth texture with a creamy base. A dream for cheese aficionados. Best enjoyed hot and fresh.",
+    "image": "/uploads/four-cheese.jpeg"
+  },
+
+  {
+    "title": "French Fries",
+    "category": "Sides",
+    "price": 119,
+    "description": "Golden, crispy potato fries sprinkled with herbs and salt. Double-fried for maximum crunch. Served hot with tomato ketchup or mayo. The perfect companion to any main course. Kids’ favorite snack and great as a quick bite. Can be made spicy on request.",
+    "image": "/uploads/fries.jpeg"
+  },
+  {
+    "title": "Chicken Nuggets",
+    "category": "Sides",
+    "price": 179,
+    "description": "Tender chicken chunks coated in crispy golden breading, deep-fried to perfection. Juicy inside and crunchy outside. Comes with choice of dips: BBQ, mustard, or mayo. A hit among both kids and adults. Tastes great as a snack or starter. Served in packs of 6.",
+    "image": "/uploads/nuggets.jpeg"
+  },
+  {
+    "title": "Mozzarella Sticks",
+    "category": "Sides",
+    "price": 159,
+    "description": "Stringy mozzarella cheese wrapped in a crispy herb coating. Melts in your mouth with every bite. Served with a spicy marinara dip. Great as a cheesy appetizer. Made fresh on order. A vegetarian favorite across all ages.",
+    "image": "/uploads/mozzarella-sticks.jpeg"
+  },
+  {
+    "title": "Loaded Nachos",
+    "category": "Sides",
+    "price": 199,
+    "description": "Corn tortilla chips smothered in melted cheese, jalapeños, olives, salsa, and sour cream. A spicy Mexican treat with layers of flavor. Ideal for sharing with friends or family. Crunchy, cheesy, and mildly tangy. A perfect snack for game nights or casual meetups.",
+    "image": "/uploads/nachos.jpeg"
+  },
+  {
+    "title": "Chicken Wings (Spicy)",
+    "category": "Sides",
+    "price": 229,
+    "description": "Succulent chicken wings coated in a spicy house sauce. Crispy on the outside, juicy inside. Served with a side of creamy ranch dip. Finger-licking good and perfect for spice lovers. Comes in servings of 6 pieces. Cooked to order for freshness.",
+    "image": "/uploads/chicken-wings.jpeg"
+  },
+
+  {
+    "title": "Coca-Cola (500ml)",
+    "category": "Drinks",
+    "price": 49,
+    "description": "Chilled, fizzy cola beverage that pairs well with any meal. Served cold and refreshing. A classic favorite to quench your thirst. Available in sealed bottle. Also offered in 1L on request. Best enjoyed with fries or spicy foods.",
+    "image": "/uploads/coke.jpeg"
+  },
+  {
+    "title": "Cold Coffee",
+    "category": "Drinks",
+    "price": 89,
+    "description": "Refreshing chilled coffee made with premium beans, milk, and ice. Blended until frothy and topped with whipped cream. Sweet, creamy, and energizing. Ideal for coffee lovers. Served in takeaway cups. Option to add chocolate syrup.",
+    "image": "/uploads/cold-coffee.jpeg"
+  },
+  {
+    "title": "Mojito (Mint Lime)",
+    "category": "Drinks",
+    "price": 69,
+    "description": "A refreshing mocktail made with muddled mint, lime, and soda. Sweet, citrusy, and cool. Garnished with mint leaves. Perfect to cool off during summer. Zero caffeine. Great as a starter drink for your meal.",
+    "image": "/uploads/mojito.jpeg"
+  },
+  {
+    "title": "Lemon Ice Tea",
+    "category": "Drinks",
+    "price": 79,
+    "description": "A lightly brewed tea infused with lemon flavor and served over ice. Sweetened with honey for a healthy twist. Ideal for tea lovers looking for something cool and refreshing. Pairs well with pizzas and sandwiches.",
+    "image": "/uploads/ice-tea.jpeg"
+  },
+  {
+    "title": "Chocolate Milkshake",
+    "category": "Drinks",
+    "price": 99,
+    "description": "A rich and creamy milkshake made with premium chocolate ice cream, milk, and topped with chocolate syrup. Thick, smooth, and utterly delicious. Great as dessert or mid-day treat. Loved by both kids and adults.",
+    "image": "/uploads/choco-shake.jpeg"
+  },
+  {
+    "title": "Spicy Paneer Pizza",
+    "category": "Pizza",
+    "price": 229,
+    "description": "A flavorful fusion of Indian paneer and Italian crust. Topped with spicy tandoori paneer chunks, capsicum, and onions. The base is spread with a spicy tomato-mayo blend. Perfectly baked to give a crispy yet cheesy bite. A hit among spice lovers. Comes with chili flakes sachets. Customizable with extra cheese.",
+    "image": "/uploads/spicy-paneer.jpeg"
+  },
+  {
+    "title": "Cheesy Farmhouse Pizza",
+    "category": "Pizza",
+    "price": 259,
+    "description": "Loaded with farm-fresh veggies like bell peppers, sweet corn, and olives. A cheese-lover’s paradise with mozzarella and cheddar blend. Baked to golden crust with creamy tomato sauce. Mildly spiced to please all palates. Available in thin crust or cheese burst. Best enjoyed with oregano sprinkles. Loved by vegetarians and kids.",
+    "image": "/uploads/farmhouse.jpeg"
+  },
+  {
+    "title": "Peri Peri Chicken Pizza",
+    "category": "Pizza",
+    "price": 289,
+    "description": "Topped with fiery peri peri chicken chunks and jalapeños. This pizza packs a punch with its smoky, spicy flavor. The base is layered with creamy garlic sauce. Finished with onion rings and a cheese mix. A bold twist to classic pizza. Pairs well with cold beverages. Served with spicy mayo.",
+    "image": "/uploads/peri-peri-chicken.jpeg"
+  },
+  {
+    "title": "Loaded Nacho Fries",
+    "category": "Sides",
+    "price": 149,
+    "description": "Crispy fries topped with cheesy nacho sauce and jalapeños. Sprinkled with herbs and peri peri seasoning. A crunchy and creamy combo that’s addictive. Served hot in a snack box. Great for movie nights or quick bites. Extra cheese option available. Comes with tangy tomato dip.",
+    "image": "/uploads/nacho-fries.jpeg"
+  },
+  {
+    "title": "Mozzarella Cheese Sticks",
+    "category": "Sides",
+    "price": 129,
+    "description": "Golden-fried cheese sticks filled with melted mozzarella. Crunchy outside and gooey inside. Served with spicy marinara dip. A favorite appetizer for all age groups. Hand-breaded and fried to perfection. Best served hot. Contains no meat — pure veg. Perfect to share with friends or enjoy solo.",
+    "image": "/uploads/cheese-sticks.jpeg"
+  },
+  {
+    "title": "Chicken Popcorn Bites",
+    "category": "Sides",
+    "price": 159,
+    "description": "Juicy boneless chicken bites, seasoned and fried until crisp. Bursting with flavor in every bite. Served with creamy garlic dip. Ideal snack for on-the-go cravings. Available in spicy or classic versions. Protein-packed and filling. Served in eco-friendly boxes. Pairs well with iced drinks or fries.",
+    "image": "/uploads/chicken-popcorn.jpeg"
+  },
+  {
+    "title": "Strawberry Smoothie",
+    "category": "Drinks",
+    "price": 99,
+    "description": "Made from fresh strawberries blended with chilled milk and yogurt. Naturally sweet and incredibly creamy. Served cold with whipped cream topping. No added artificial flavors. Rich in vitamins and antioxidants. Served in eco-friendly cups. Perfect for summer refreshment or as a sweet side.",
+    "image": "/uploads/strawberry-smoothie.jpeg"
+  },
+  {
+    "title": "Masala Lemon Soda",
+    "category": "Drinks",
+    "price": 59,
+    "description": "Zesty soda with Indian masala twist. A bubbly blend of lemon juice, black salt, cumin, and soda water. Served chilled in a tall glass. Acts as a great digestive drink post-meal. Vegan-friendly and refreshing. Comes with optional mint topping. A desi favorite!",
+    "image": "/uploads/masala-soda.jpeg"
+  },
+  {
+    "title": "Oreo Chocolate Shake",
+    "category": "Drinks",
+    "price": 109,
+    "description": "A creamy blend of crushed Oreos, chocolate syrup, and milk. Topped with whipped cream and chocolate shavings. Perfectly chilled and thick in texture. Served in large takeaway cups. A dessert and drink in one. Loved by all age groups. Pairs great with fries or burgers.",
+    "image": "/uploads/oreo-shake.jpeg"
+  }
+]
+
+
